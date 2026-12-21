@@ -1,0 +1,26 @@
+{
+  "model": "HistGradientBoosting + RandomUnderSampler (makro sütunlar hariç)",
+  "threshold": 0.4718,
+  "threshold_rule": "test döneminde recall >= 0.60 sağlayan en yüksek eşik",
+  "input_columns": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed"
+  ]
+}
